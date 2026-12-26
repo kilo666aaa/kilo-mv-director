@@ -3,7 +3,7 @@ name: kilo-mv-director
 description: "Kilo 的歌曲驱动 MV 导演流程。收到一首歌、原始音频或音乐短片构想，用户希望做 MV、视觉短片、音乐影像或续做相关项目时，先判断适配度，未点名时询问是否采用。涵盖听辨、创意、动态分镜、表演或视觉测试、样片、制作与审片。适用于叙事、实拍、动画、舞台、抽象、歌词设计和混合形式。单纯听歌、转写、封面、转码、文案及无关视频无需启动。"
 metadata:
   author: "Kilo (@kilo666aaa)"
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Kilo · MV 导演
@@ -38,7 +38,7 @@ metadata:
 
 - 选方向、音乐证据、无歌词和重复段设计，读 [从声音开始](references/song-to-screen.md)。
 - 决定测试方式、表演、视觉设计、镜头连续性，读 [试最难的一镜](references/shot-lab.md)。
-- 时间表、断点续做、终审与交付，读 [制作与审片](references/production.md)。
+- 时间表、断点续做、终审、发布交接与归档，读 [制作与审片](references/production.md)。
 - 需要本地工具时，先看 [工具用法](references/tools.md)。可运行 [mv.py](scripts/mv.py) 建立私有工作目录、检查镜头与 SRT、用本地音频和静帧生成动态分镜、检查成片。无需脚本也可按既有剪辑软件工作。
 
 ## 必守的判断
