@@ -6,7 +6,7 @@
 
 《天天》里，我让一个人走在雨中，把伞偏向空出来的半边。后来另一个人回到伞下，发现他淋湿了，把伞扶回中间。想念和回应，靠同一把伞的两次移动讲完。这里留下的是创作这部 MV 时学到的方法。换一首歌，主角也可能是呼吸、一次停顿、一束光，甚至一整座城市。
 
-[打开技能](skills/kilo-mv-director/SKILL.md) · [读《天天》制作复盘](docs/tiantian.md) · [看工具和时间表用法](skills/kilo-mv-director/references/tools.md)
+[打开技能](skills/kilo-mv-director/SKILL.md) · [复制分阶段提示词](docs/mv-prompts.md) · [读《天天》制作复盘](docs/tiantian.md) · [看工具和时间表用法](skills/kilo-mv-director/references/tools.md)
 
 ## 把一首歌交给它
 
